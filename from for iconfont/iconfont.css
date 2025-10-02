@@ -1,0 +1,65 @@
+@font-face {
+  font-family: "iconfont"; /* Project id  */
+  src: url('iconfont.ttf?t=1747658946111') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-yonghu:before {
+  content: "\e66b";
+}
+
+.icon-youxiang:before {
+  content: "\e631";
+}
+
+.icon-yonghu1:before {
+  content: "\e639";
+}
+
+.icon-youxiang1:before {
+  content: "\e623";
+}
+
+.icon-youxiang2:before {
+  content: "\e612";
+}
+
+.icon-yonghu2:before {
+  content: "\e60a";
+}
+
+.icon-youxiang3:before {
+  content: "\e63e";
+}
+
+.icon-mimasuo:before {
+  content: "\e605";
+}
+
+.icon-youxiang4:before {
+  content: "\e908";
+}
+
+.icon-mimasuo1:before {
+  content: "\e678";
+}
+
+.icon-24gl-mailboxFull:before {
+  content: "\e948";
+}
+
+.icon-24gf-user2:before {
+  content: "\eb2a";
+}
+
+.icon-jurassic_password:before {
+  content: "\e69e";
+}
+

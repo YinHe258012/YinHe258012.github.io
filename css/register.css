@@ -1,0 +1,73 @@
+form {
+  padding-top: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  height: 350px;
+  margin: 100px auto;
+  border: 2px solid #ccc;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), /* 基础边框（透明色模拟边框） */ 0 2px 4px rgba(0, 0, 0, 0.1), /* 第一层阴影 */ 0 4px 8px rgba(0, 0, 0, 0.1), /* 第二层阴影（增强深度） */ 0 8px 16px rgba(0, 0, 0, 0.1);
+  /* 第三层阴影（最远层） */
+  background: white;
+  border-radius: 8px;
+}
+.log {
+  background: url(../images/logo.png) no-repeat center;
+  width: 200px;
+  height: 88px;
+  margin-bottom: 20px;
+}
+.input-group {
+  padding-right: 35px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  width: 100%;
+}
+.input-group input {
+  flex: 1;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.input-group label {
+  width: 80px;
+  /* 固定标签宽度 */
+  text-align: right;
+  margin-right: 10px;
+  font-size: 14px;
+}
+button {
+  margin-left: 30px;
+  width: 200px;
+  height: 40px;
+  border-radius: 40px;
+  background-color: #00be9a;
+  border: none;
+}
+button a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  line-height: 40px;
+  color: #fff;
+}
+.leave {
+  width: 100%;
+  text-align: center;
+}
+.leave a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  line-height: 40px;
+  color: #00be9a;
+}
+.register {
+  font-size: 12px;
+  color: #a4a0a0;
+}

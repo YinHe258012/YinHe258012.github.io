@@ -1,0 +1,277 @@
+/* 头尾各个页面相同的样式 */
+/* 此CSS文件控制网站头部区域和底部区域的样式 */
+/* 版心 */
+.wrapper {
+  margin: 0px auto;
+  width: 1240px;
+}
+
+/* 网站首页快捷导航区域  */
+.shortcut {
+  height: 52px;
+  background-color: #333333;
+}
+
+.shortcut .wrapper {
+  display: flex;
+  justify-content: flex-end;
+  height: 52px;
+  background-color: #333333;
+}
+
+.shortcut ul {
+  display: flex;
+  line-height: 52px;
+}
+
+.shortcut li a {
+  padding: 0px 15px;
+  border-right: 1px solid #999;
+  font-size: 14px;
+  color: #fff;
+}
+
+.shortcut li:last-child a {
+  border-right: none;
+}
+
+.shortcut .wrapper ul li a:hover {
+  color: #26b99b;
+}
+
+.shortcut li .iconfont {
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+/* 网站头部区域 */
+.header {
+  display: flex;
+  margin-top: 22px;
+  margin-bottom: 22px;
+  height: 88px;
+  /* background-color: pink; */
+}
+
+/* logo区域 */
+.logo {
+  margin-right: 41px;
+  width: 200px;
+  height: 88px;
+  /* background: skyblue; */
+}
+
+.logo a {
+  display: block;
+  width: 200px;
+  height: 88px;
+  background-image: url(../images/logo.png);
+  /* 去掉a标签包裹的文字 */
+  font-size: 0px;
+}
+
+/* 导航区域 */
+.nav {
+  margin-top: 33px;
+  margin-right: 28px;
+}
+
+.nav ul {
+  display: flex;
+}
+
+.nav ul li {
+  margin-right: 47px;
+}
+
+.nav li a {
+  padding-bottom: 10px;
+  /* background-color: skyblue; */
+  border-bottom: 2px solid #fff;
+}
+
+.nav li a:hover {
+  color: #5eb69c;
+  border-bottom: 2px solid #5eb69c;
+}
+
+/* 搜索区域 */
+.search {
+  display: flex;
+  margin-top: 33px;
+  margin-right: 45px;
+  /* background-color: skyblue; */
+  width: 170px;
+  height: 34px;
+  border-bottom: 2px solid #f4f4f4;
+}
+
+.search input {
+  flex: 1;
+  /* 遇到问题:浏览器优先生效input标签默认的宽度,flex:1不生效` */
+  /* 这里的width:0的作用是重置input标签默认宽度,不再生效自己的默认宽度.使flex:1生效 */
+  width: 0px;
+
+  margin-left: 8px;
+}
+
+.search .iconfont {
+  font-size: 18px;
+  color: #ccc;
+}
+
+/* 购物车区域 */
+.cart {
+  /* 父级相对定位 */
+  position: relative;
+  margin-top: 33px;
+}
+
+.cart .iconfont {
+  /* 字体图标可通过调整字号来调节大小 */
+  font-size: 24px;
+}
+
+.cart i {
+  /* 子级相对定位 */
+  position: absolute;
+  top: 1px;
+  /* 此处不可写right,否则提示框内数字长度增加后，
+    提示框会向左边方向撑开，遮挡购物车图标，应当写left
+    使提示框往右边空白处撑开 */
+  /* right: 定位右对齐 */
+  /* right: 1px; */
+  left: 15px;
+  /* 此处美化购物车图标右上角商品数量提示框
+       在真实的网站中，商品数量是动态变化的，数字
+       长度也是不固定的，故此处不能写提示框宽度参数！
+       应当靠内容撑开提示框宽度
+ */
+  height: 15px;
+  padding: 0px 5.5px;
+  background-color: #e26237;
+  border-radius: 7.5px;
+  font-size: 14px;
+  color: #fffefe;
+  line-height: 15px;
+}
+
+/* 网站底部区域 */
+.footer {
+  height: 581.5px;
+  background-color: #f5f5f5;
+}
+
+/* 服务区域 */
+.footer .service {
+  display: flex;
+  padding: 60px 0px;
+  height: 178px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.service ul {
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+}
+
+.service li {
+  display: flex;
+  width: 190px;
+  height: 58px;
+  /* background-color: pink; */
+}
+
+.service li h5 {
+  margin-right: 20px;
+  width: 58px;
+  height: 58px;
+  /* CSS精灵图 */
+  background-image: url(../images/sprite.png);
+}
+
+.service li:nth-child(2) h5 {
+  background-position: 0 -58px;
+}
+
+.service li:nth-child(3) h5 {
+  background-position: 0 -116px;
+}
+
+.service li:nth-child(4) h5 {
+  background-position: 0 -174px;
+}
+
+.service li p {
+  font-size: 28px;
+  line-height: 58px;
+}
+
+/* 帮助区域 */
+
+.footer .help {
+  display: flex;
+  justify-content: space-between;
+  height: 302.5px;
+  padding-top: 60px;
+  /* background-color: pink; */
+}
+
+/* left */
+.help .left {
+  display: flex;
+}
+
+.help .left dl {
+  margin-right: 84px;
+}
+
+.help .left dl:last-child {
+  margin-right: 0px;
+}
+
+.help .left dt {
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.help .left a {
+  color: #969696;
+}
+
+.help .left dd {
+  margin-bottom: 10.5px;
+}
+
+.help .left .iconfont {
+  color: #5eb69c;
+  margin-left: 5px;
+}
+
+/* right */
+.help .right ul {
+  display: flex;
+}
+
+.help .right li:first-child {
+  margin-right: 55px;
+}
+
+/* 版权区域 */
+.copyright {
+  text-align: center;
+}
+
+.copyright p,
+.copyright a {
+  color: #a1a1a1;
+}
+
+.copyright p {
+  margin-bottom: 10px;
+}
+
+.copyright a {
+  margin: 0px 10px;
+}

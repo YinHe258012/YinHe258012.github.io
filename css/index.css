@@ -1,0 +1,485 @@
+/* 首页内容样式 */
+/* 首页banner区域 */
+.banner {
+    height: 500px;
+    background-color: #F5F5F5;
+}
+
+.banner .wrapper {
+    /* 父级添加相对定位 */
+    position: relative;
+    height: 500px;
+    background-color: pink;
+    /* 给父级添加溢出隐藏 */
+    overflow: hidden;
+}
+
+/* 轮播图 */
+.banner .wrapper .pic {
+    display: flex;
+    /* 由于父级宽度过小，flex布局下子级弹性盒子挤压导致图片无法占据整个版心区域
+    因此需要加大ul宽度，使得子级弹性盒子不压缩，并且给父级添加溢出隐藏 */
+    width: 3720px;
+
+}
+
+/* 侧导航 */
+.banner .wrapper .subnav {
+    /* 子级添加绝对定位 */
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 250px;
+    height: 500px;
+    background-color: rgba(0, 0, 0, 0.42);
+}
+
+.banner .subnav li {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 29px;
+    padding-right: 12px;
+    height: 50px;
+    /* background-color: pink; */
+    line-height: 50px;
+    color: #fff;
+
+}
+
+/* 先写通用样式，特殊样式后续起类名单独写 */
+.banner .subnav a {
+    margin-right: 5px;
+    font-size: 14px;
+    color: #fff;
+}
+
+.banner .subnav .classify {
+    font-size: 16px;
+    margin-right: 14px;
+}
+
+.banner li .iconfont {
+    font-size: 14px;
+}
+
+.banner .subnav li:hover {
+    background-color: #00BE9A;
+}
+
+/* 圆点指示器 */
+.banner ol {
+    display: flex;
+    /* 绝对定位 */
+    position: absolute;
+    bottom: 17px;
+    right: 16px;
+}
+
+/* 外围大圈部分 */
+.banner ol li {
+    margin-left: 8px;
+    width: 22px;
+    height: 22px;
+    /* background-color: pink; */
+    border-radius: 50%;
+}
+
+/* 中心白色实心圆部分 */
+.banner ol i {
+    display: block;
+    margin: 4px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+/* 选中状态下的圆点样式 */
+.banner ol .current {
+    background-color: rgba(255, 255, 255, 0.5);
+
+}
+
+/* 私自加的效果 */
+.banner ol li:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* 公共样式区域 */
+/* 公共样式选择器不可出现差异化的父级类名 */
+/* 个别差异化样式单独设置 */
+/* 公用标题部分 */
+.title {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    height: 42px;
+    /* 纠错 */
+    /* line-height: 42px; */
+    /* background-color: pink; */
+}
+
+.title .left {
+    display: flex;
+}
+
+.title .left h3 {
+    margin-right: 35px;
+    font-size: 30px;
+}
+
+.title .left p {
+    /* 调整描述文字侧轴对齐方式，使文字底对齐 */
+    align-self: flex-end;
+    color: #A1A1A1;
+}
+
+.title .right .more {
+    line-height: 42px;
+    color: #A1A1A1;
+}
+
+.title .right .more .iconfont {
+    margin-left: 10px;
+}
+
+.title .right .more:hover {
+    color: #5EB69C;
+}
+
+/* 公用内容部分 */
+.bd ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.bd li {
+    /* 指定图片宽高属性，即便图片尺寸
+    刚刚好，否则浏览器加载图片时可能会
+    导致页面布局错乱 */
+    width: 304px;
+    height: 404px;
+    background-color: #EEF9F4;
+}
+
+.bd li .pic {
+    width: 304px;
+    height: 304px;
+
+}
+
+.bd li .txt {
+    text-align: center;
+}
+
+.bd li .txt h4 {
+    margin-top: 17.5px;
+    margin-bottom: 8.5px;
+    font-size: 20px;
+}
+
+
+
+/* 差异化设置样式，需加上父级类名 */
+.goods .bd p {
+    font-size: 18px;
+    color: #AA2113;
+}
+
+.goods .bd .txt span {
+    margin-left: 3px;
+    font-size: 22px;
+    color: #AA2113;
+}
+
+/* 人气好物区域差异化样式 */
+.recommend li {
+    background-color: #fff;
+}
+
+.recommend li span {
+    color: #A1A1A1;
+}
+
+/* 热门品牌区域 */
+.brand {
+    margin-top: 60px;
+    height: 468px;
+    background-color: #F5F5F5;
+}
+
+.brand .wrapper {
+    overflow: hidden;
+    height: 468px;
+    /* background-color: pink; */
+}
+
+/* 左右切换箭头部分采用子绝父相方式进行定位 */
+.brand .title {
+    /* 父级添加相对定位 */
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.brand .button {
+    display: flex;
+    /* 子级添加绝对定位 */
+    position: absolute;
+    /* 边偏移属性，在父级盒子右方添加0像素的边距 */
+    right: 0px;
+    bottom: -25px;
+}
+
+.brand .button a {
+    margin-left: 12px;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    line-height: 20px;
+    color: #fff;
+
+}
+
+.brand .button .prev {
+    background-color: #ddd;
+}
+
+.brand .button .next {
+    background-color: #00BE9A;
+}
+
+.button .prev :hover {
+    background-color: #00BE9A;
+}
+
+/* .brand .button .iconfont {
+    line-height: 20px;
+} */
+
+/* 热门品牌内容区域样式差异化设置 */
+.brand .bd li {
+    width: 244px;
+    height: 306px;
+}
+
+/* 生鲜区域-公共样式 */
+/* 标题 */
+.fresh .title {
+    margin-top: 60px;
+    margin-bottom: 20px;
+}
+
+.title .right {
+    display: flex;
+
+}
+
+.title ul {
+    display: flex;
+    /* 此处使菜单居中不可使用lin-height属性
+    否则给a添加背景色时会出现问题 */
+    margin-top: 10px;
+    /* line-height: 42px; */
+    margin-right: 58px;
+}
+
+.title .right li a {
+    display: block;
+    margin-left: 6px;
+    padding: 0 7px;
+    line-height: 20px;
+    height: 20px;
+    /* background-color: #00BE9A; */
+
+}
+
+.title .right ul .active {
+    background-color: #00BE9A;
+    color: #fff;
+}
+
+/* 内容 */
+.content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.content .left {
+    width: 248px;
+    height: 610px;
+    /* background-color: pink; */
+}
+
+.content .right {
+    width: 968px;
+    height: 610px;
+    /* background-color: pink; */
+}
+
+.content .right ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.content .right li {
+    position: relative;
+    padding: 10px 21px 0px;
+    width: 242px;
+    height: 305px;
+    border: 2px solid #fff;
+    /* 默认隐藏产品底部绿色区域 */
+    overflow: hidden;
+}
+
+/* 产品内容 */
+.content .pic {
+    width: 200px;
+    height: 180px;
+}
+
+.content .info {
+    margin-top: 14px;
+    margin-bottom: 5px;
+    height: 60px;
+    line-height: 19px;
+}
+
+.content .txt .price p {
+
+    color: #AA2113;
+}
+
+.content .txt .price span {
+    margin-left: 5px;
+    font-size: 22px;
+    color: #AA2113;
+}
+
+/* 产品底部绿色区域 */
+.content li .cover {
+    padding-top: 15px;
+    position: absolute;
+    left: 0px;
+    /* bottom: 0px; */
+    bottom: -86px;
+    width: 242px;
+    height: 84px;
+    background-color: #00BE9A;
+    text-align: center;
+    color: #fff;
+    /* 添加过渡效果 */
+    transition: all 0.5s;
+}
+
+.content .cover p:first-child {
+    font-size: 18px;
+}
+
+.content .cover p:nth-child(2) {
+    margin: 0px auto;
+    width: 120px;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.11);
+}
+
+.content .cover p:nth-child(3) .iconfont {
+    font-size: 14px;
+}
+
+/* 鼠标悬停状态 */
+.content .right li:hover .cover {
+    bottom: 0px;
+}
+
+.content .right li:hover {
+    border: 2px solid #00BE9A;
+}
+
+/* 最新专题区域 */
+.topic {
+    margin-bottom: 40px;
+}
+
+.topic .title {
+    margin-top: 100px;
+    margin-bottom: 30px;
+}
+
+.topic-bd ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.topic-bd li {
+    width: 405px;
+    height: 355px;
+    /* background-color: pink; */
+}
+
+.topic-bd .pic {
+    position: relative;
+    width: 405px;
+    height: 288px;
+}
+
+.topic-bd .txt .left {
+    display: flex;
+}
+
+.topic-bd .txt {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 15px;
+    width: 405px;
+    height: 67px;
+    /* background-color: skyblue; */
+    font-size: 14px;
+    color: #666;
+}
+
+.topic-bd .txt .left p {
+    margin-right: 20px;
+}
+
+.topic-bd .txt .left p:nth-child(1) i {
+    color: #AA2113;
+}
+
+/* 定位区域 */
+.topic-bd .cover {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 15px;
+    /* 侧轴居中 */
+    align-items: center;
+    width: 405px;
+    height: 90px;
+    /* 渐变效果 */
+    background-image: linear-gradient(180deg, rgba(137, 137, 137, 0.00) 0%, rgba(0, 0, 0, 0.90) 100%);
+}
+
+.topic-bd .cover .left {
+    color: #fff;
+}
+
+.topic-bd .cover .left h4 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.topic-bd .cover .right {
+    padding: 0px 7px;
+    height: 25px;
+    background-color: #fff;
+    color: #AA2113;
+    font-size: 15px;
+}
+
+.topic-bd .cover .right span {
+    font-size: 18px;
+}
