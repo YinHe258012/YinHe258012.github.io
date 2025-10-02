@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/login.css" />
+    <link rel="stylesheet" href="./from for iconfont/iconfont.css" />
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <form action="#" name="login" method="post" autocomplete="on">
+      <div class="log"></div>
+      <h1>注册</h1>
+      <div class="username input-group">
+        <label for="username"></label>
+        <div class="input-iconfont">
+          <span class="iconfont icon-yonghu2"></span>
+          <input
+            type="text"
+            name="username"
+            id="username"
+            placeholder="请输入用户名"
+          />
+        </div>
+      </div>
+      <div class="password input-group">
+        <label for="email"></label>
+        <div class="input-iconfont">
+          <div class="input-iconfont">
+            <span class="iconfont icon-youxiang4"></span>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="请输入电子邮箱地址"
+              required
+              pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+              title="请输入有效的邮箱地址（如：user@example.com）"
+            />
+          </div>
+          <!-- 
+          正则解释：
+          [a-zA-Z0-9._%+-]+：匹配用户名部分（允许字母、数字、符号 . _ % + -）。
+          @：必须包含 @ 符号。
+          [a-zA-Z0-9.-]+：匹配域名部分（如 gmail、example.co）。
+          \.[a-zA-Z]{2,}$：匹配顶级域名（如 .com、.org，至少 2 位字母）。
+           -->
+        </div>
+      </div>
+      <button type="submit">注册</button>
+      <p>已有账号？<a href="./login.html">立即登录</a></p>
+    </form>
+  </body>
+</html>
